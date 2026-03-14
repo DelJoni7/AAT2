@@ -1,0 +1,45 @@
+section{
+    font-family: 'Times New Roman', Times, serif;
+}
+.descp{
+    display: flex;
+    flex-direction: row;
+}
+div{
+    width: 50%;
+    height: 300px;
+}
+.titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    flex-direction: column;
+}
+.tamaño{
+    font-size: 40px;
+}
+.info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.info>button{
+    background-color: #d6d2d2;
+    border-radius: 10px;
+    height: 40px;
+    border: 0px;
+    transition: transform ease 0.2s ;
+}
+button:hover{
+    transform: scale(1.1);
+}
+.info>button>a{
+    text-decoration: none;
+    color: #30343f;
+}
+.color{
+    font-size: 60px;
+    color: gray;
+}

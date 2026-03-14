@@ -1,0 +1,22 @@
+footer{
+    width: 100%;
+    height: 30px;
+    background-color: black;
+    border-radius: 15px;
+    margin-top: 10px;
+    display: flex;
+}
+.star{
+    height: 30px;
+}
+.end{
+    display: flex;
+    justify-content: end;
+    margin-right: 10px;
+    height: 30px;
+    color: white;
+}
+footer>div>a{
+    text-decoration: none;
+    color: white;
+}

@@ -1,0 +1,149 @@
+/* Contenedores del primer productos */
+.Product1{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    width: 100%;
+    height: 400px;
+}
+.Info1{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+}
+.padd{
+    padding: 70px;
+}
+.Fot1{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Fot1>img{
+    width: 30vh;
+    height: 30vh;
+    transition: transform ease 1s;
+    border-radius: 20px;
+}
+.Fot1>img:hover{
+    transform: scale(1.1);
+}
+button{
+    background-color: #778da9;
+    color: white;
+}
+/* Contenedores del segundo producto */
+.Product2{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    width: 100%;
+    height: 400px;
+}
+.Info2{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+}
+.padd{
+    padding: 70px;
+}
+.Fot2{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Fot2>img{
+    width: 30vh;
+    height: 30vh;
+    transition: transform ease 1s;
+    border-radius: 20px;
+}
+.Fot2>img:hover{
+    transform: scale(1.1);
+}
+/* contenedores del tercer producto */
+.Product3{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    width: 100%;
+    height: 400px;
+}
+.Info3{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+}
+.padd{
+    padding: 70px;
+}
+.Fot3{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Fot3>img{
+    width: 30vh;
+    height: 30vh;
+    transition: transform ease 1s;
+    border-radius: 20px;
+}
+.Fot3>img:hover{
+    transform: scale(1.1);
+}
+
+/* Contenedor del Producto 4 */
+.Product4{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    width: 100%;
+    height: 400px;
+}
+.Info4{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+}
+.padd{
+    padding: 70px;
+}
+.Fot4{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Fot4>img{
+    width: 30vh;
+    height: 30vh;
+    transition: transform ease 1s;
+    border-radius: 20px;
+}
+.Fot4>img:hover{
+    transform: scale(1.1);
+}
